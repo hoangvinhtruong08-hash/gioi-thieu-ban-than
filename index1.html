@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu bản thân - Hoàng Vĩnh Trường</title>
+  <style>
+    :root { color-scheme: light dark; --nen:#f3f6fa; --chu:#14233b; --nhan:#0b5cad; --vien:#b8c6da; }
+    @media (prefers-color-scheme: dark) {
+      :root { --nen:#101a2a; --chu:#e8eef7; --nhan:#7db8f5; --vien:#3a4c68; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0 auto; max-width:720px; padding:20px; background:var(--nen); color:var(--chu);
+           font-family: "Segoe UI", Arial, sans-serif; line-height:1.6; }
+    header { display:flex; flex-wrap:wrap; gap:20px; align-items:center; border-bottom:4px solid var(--nhan); padding-bottom:16px; }
+    img { width:140px; height:140px; object-fit:cover; border-radius:50%; }
+    h1, h2, a { color:var(--nhan); }
+    .khung-bang { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; }
+    th, td { border:1px solid var(--vien); padding:8px; text-align:left; }
+    label { display:block; margin-top:12px; }
+    input, textarea { width:100%; padding:8px; font:inherit; }
+    button { margin-top:12px; padding:10px 24px; font:inherit; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="avatar.jpg" alt="Ảnh đại diện của Hoàng Vĩnh Trường">
+    <div>
+      <h1>Hoàng Vĩnh Trường</h1>
+      <p>Sinh viên ngành Công nghệ thông tin</p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Giới thiệu bản thân</h2>
+    <p>Xin chào, tôi tên là Hoàng Vĩnh Trường, hiện đang là sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Giao thông Vận tải. Mình yêu thích lập trình, tìm hiểu về an ninh mạng và CTF.</p>
+
+    <h2>Sở thích</h2>
+    <ol>
+      <li>Thích các hoạt động thể thao</li>
+      <li>Thích chơi game và nghe nhạc</li>
+    </ol>
+
+    <h2>Quá trình học tập</h2>
+    <div class="khung-bang">
+      <table>
+        <tr><th>Thời gian</th><th>Trường</th></tr>
+        <tr><td>2026 - nay</td><td>Trường Đại học Giao thông Vận tải</td></tr>
+        <tr><td>2023 - 2026</td><td>Trường THPT Lý Tự Trọng - Ninh Bình</td></tr>
+      </table>
+    </div>
+
+    <h2>Liên kết cá nhân</h2>
+    <ul>
+      <li><a href="https://github.com/TEN-TAI-KHOAN">Trang GitHub cá nhân</a></li>
+      <li><a href="mailto:email-cua-ban@example.com">Gửi email cho tôi</a></li>
+    </ul>
+
+    <h2>Liên hệ</h2>
+    <form action="mailto:email-cua-ban@example.com" method="post" enctype="text/plain">
+      <label for="ten">Họ tên</label>
+      <input id="ten" name="ten" type="text" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="loinhan">Lời nhắn</label>
+      <textarea id="loinhan" name="loinhan" rows="4" required></textarea>
+      <button type="submit">Gửi lời nhắn</button>
+    </form>
+  </main>
+</body>
+</html>
